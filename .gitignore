@@ -1,0 +1,69 @@
+﻿# Prerequisites
+*.d
+
+# Compiled object files
+*.slo
+*.lo
+*.o
+*.obj
+
+# Precompiled headers
+*.gch
+*.pch
+
+# Linker files
+*.ilk
+
+# Debugger files
+*.pdb
+*.dSYM/
+*.dwo
+
+# Dynamic libraries
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# Static libraries
+*.lai
+*.la
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# Build directories
+build/
+Build/
+build-*/
+cmake-build-*/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+install_manifest.txt
+compile_commands.json
+
+# CTest
+Testing/
+
+# Package managers
+vcpkg_installed/
+
+# IDE/editor files
+.idea/
+.vscode/
+.vs/
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+*.swp
+.cache/
